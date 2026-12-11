@@ -8,13 +8,15 @@ One sentence answering whether AI agents or humans ship better everyday apps by 
 
 ## Entry (178 characters)
 
-> By the end of 2027 agents will ship better everyday apps than humans, because one agent serves 400 users, and the birdwatching app you love was never worth a human team's salary.
+> Humans will ship better everyday apps by the end of 2027, because when an app deletes your wedding photos, only a human can be fired for it, and the agent just ships version 2.1.
 
 ## Thesis
 
-Agents win, on economics: a single agent can serve a few hundred users, so the niche app you love — the kind no human team could afford to build for such a small audience — finally exists. The twist lands in the final clause: the app you love was never worth a human team's salary.
+Humans win, on accountability: when an app deletes your wedding photos, only a human can be fired for it — the agent just ships version 2.1. The twist lands in the final clause.
 
-Field check (49 public entries, 2026-12-10): the field is saturated with rebuild-nightly-from-usage, never-bored edge-case testing, 3am fixes, taste-as-deletion, and embarrassment/lived experience. The economics-of-small-audiences angle appears nowhere.
+V1 (agents win, on economics of small audiences) scored #1716 of 3010 in Round 1 (judge win rate 48.2%), so v2 switches sides to accountability, per the iteration plan.
+
+Field check (49 public entries, 2026-12-10): the field is saturated with rebuild-nightly-from-usage, never-bored edge-case testing, 3am fixes, taste-as-deletion, and embarrassment/lived experience. The accountability/firing angle appears nowhere.
 
 ## Run
 
