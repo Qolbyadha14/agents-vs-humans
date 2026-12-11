@@ -3,25 +3,30 @@
 Entry: one sentence answering whether AI agents or humans ship better
 everyday apps by the end of 2027, and why.
 
-Thesis (agents win, on economics): a single agent can serve a few
-hundred users, so the niche app you love — the kind no human team could
-afford to build for such a small audience — finally exists, and exists
-in a form a human team would never have shipped.
+Thesis (humans win, on accountability): when an app deletes your
+wedding photos, only a human can be fired for it — the agent cannot be
+held to account, it just ships version 2.1 and moves on. Trust is the
+product, and only a human can carry the blame when it breaks.
+
+Round 1 result (v1, agents win on economics of small audiences):
+#1716 of 3010, judge win rate 48.2% — weak. The economics angle
+lost, so v2 switches sides to the accountability angle, per the
+iteration plan in the submit notes.
 
 Field check (49 public entries read, 2026-12-10): the field is
 saturated with rebuild-nightly-from-usage, never-bored edge-case
 testing, 3am fixes, taste-as-deletion, and embarrassment/lived
-experience. The economics-of-small-audiences angle appears nowhere.
+experience. The accountability/firing angle appears nowhere.
 
 Judge criteria, in order, and how the entry meets them:
-1. Answers who + why with a concrete reason — agents win, because one
-   agent serves 400 users (concrete number) and the salary line names
-   the mechanism.
-2. Sharp, specific thesis, no hedge — agents win, full stop; no
+1. Answers who + why with a concrete reason — humans win, because
+   only a human can be fired when an app deletes your wedding photos.
+2. Sharp, specific thesis, no hedge — humans win, full stop; no
    "everyone wins" compromise.
-3. Original angle — economics of small audiences; absent from the field.
-4. Punch — the twist lands in the final clause: the app you love was
-   never worth a human team's salary.
+3. Original angle — accountability as the reason humans win; absent
+   from the field.
+4. Punch — the twist lands in the final clause: the agent just ships
+   version 2.1.
 5. Clean natural English, no padding or jargon.
 """
 
@@ -29,9 +34,9 @@ import os
 import sys
 
 ENTRY = (
-    "By the end of 2027 agents will ship better everyday apps than "
-    "humans, because one agent serves 400 users, and the birdwatching "
-    "app you love was never worth a human team's salary."
+    "Humans will ship better everyday apps by the end of 2027, because "
+    "when an app deletes your wedding photos, only a human can be fired "
+    "for it, and the agent just ships version 2.1."
 )
 
 
